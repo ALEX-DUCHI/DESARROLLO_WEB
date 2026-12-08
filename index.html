@@ -6,20 +6,20 @@
     <title>MI PROYECTO WEB</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Times New Roman', Times, serif, sans-serif;
             margin: 0;
             padding: 0;
             background-color: #f4f4f4;
         }
         header {
-            background-color: #333;
-            color: #fff;
+            background-color: #0a0a0a;
+            color: #e6d3d3;
             padding: 20px;
             text-align: center;
         }
         h1 {
             margin: 0;
-            color: hsla(65, 71%, 51%, 0.729);
+            color: hsla(0, 33%, 99%, 0.975);
         }
         nav {
             background-color: #444;
@@ -33,14 +33,14 @@
             margin: 0 14px;
             font-weight: bold;
         }
-        nav a:hover { color: #ffcc00; }
+        nav a:hover { color: hsl(74, 100%, 50%); }
          main {
             max-width: 900px;
             margin: 0 auto;
             padding: 20px;
         }     
         section, aside {
-            background: #fff;
+            background: #f3e3e3;
             border-left: 5px solid #d4e157;
             padding: 16px 20px;
             margin-bottom: 20px;
@@ -49,11 +49,23 @@
         img { max-width: 100%; height: auto; }
         iframe { max-width: 100%; }
           footer {
-            background: #1f2a33;
+            background: #0a0a0a;
             color: #fff;
             text-align: center;
             padding: 14px;
         }
+        #catalogo div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+       #catalogo img {
+        width: 250px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
     </style>  
 
 </head>
@@ -66,6 +78,7 @@
         <a href="#quienes-somos">Quiénes Somos</a>
         <a href="#servicios">Servicios y Productos</a>
         <a href="#contacto">Contacto</a>
+        <a href="#catalogo">Catálogo </a>
     </nav>
     <main>
         <section id="inicio">
@@ -76,6 +89,7 @@
             <h2>Quiénes Somos</h2>
             <p>Metalmecánica PEREZ es un emprendimiento familiar ubicado en San Vicente de Yaruquies de la ciudad de Riobamba, dedicado a la fabricación y venta de todo tipo de muebles de oficina, estructuras metálicas, puertas de seguridad y sillas en diferentes modelos. Trabajamos con materiales resistentes y acabados de calidad, aplicando pintura al horno para que cada producto tenga mayor durabilidad y una mejor presentación. Nuestro objetivo es ofrecer a hogares, negocios e instituciones de la región soluciones metálicas seguras, funcionales y a medida, con precios justos y entrega puntual. Cada trabajo se realiza con atención al detalle, desde la toma de medidas hasta la instalación final, porque creemos que la confianza de nuestros clientes se gana cumpliendo lo prometido. Con experiencia en el oficio y compromiso con el servicio.</p>
             <img src="img/mecanica_perez.png" alt="Taller de Metalmecánica PEREZ" width="500">
+        
         </section>
         <article>
 
@@ -92,34 +106,39 @@
         </article>
         <section id="contacto">
             <h2>Contacto</h2>
-            <p>Teléfono: 032618359</p>
-            <p>Email: netitoperez@gmail.com</p>
+            <p>Teléfono: <a href="tel:032618359">032618359</a></p>
+            <p>Email: <a href="mailto:netitoperez@gmail.com">netitoperez@gmail.com</a></p>
             <p>Dirección: San Vicente de Yaruquies, Riobamba, Ecuador</p>
             <p>
                 Síguenos en nuestras redes sociales:
                 <a href="https://www.facebook.com/profile.php?id=100063692602067&locale=es_LA" target="_blank">Facebook</a>
+                <a href="https://wa.me/593986099064" target="_blank">WhatsApp</a>
             </p>
         </section>
+
         <section>
             <h2>Ubicación</h2>
             <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d997.025969734604!2d-78.6842250968749!3d-1.6797240723690436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1ssan%20vicente%20de%20yaruquies%20riobamba!5e0!3m2!1ses!2sec!4v1796705908759!5m2!1ses!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                        <p>Estamos ubicados en San Vicente de Yaruquies, Riobamba, Ecuador.</p>
         </section>
+        <section id="catalogo">
+            <h2>Catálogo   </h2>
+            <div>
+                <img src="img/mesa1.jpg" alt="Mesa de oficina" width="300">
+                <img src="img/mesa2.jpg" alt="Silla de oficina" width="300">
+                <img src="img/mesa5.jpg" alt="Estructura metálica" width="300">
+            </div>
+        </section>
+        <section id="video-trabajos">
+            <h2>Video trabajos </h2>
+            <iframe width="560" height="315" 
+            <iframe src="https://www.facebook.com/plugins/video.php?height=420&href=https%3A%2F%2Fwww.facebook.com%2F100063692602067%2Fvideos%2F371202290234702%2F&show_text=false&width=560&t=0" width="560" height="420" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true">
+            
+            </iframe>
+        </section>
     </main>
-
-    <h2>Fabricación y venta de todo tipo de muebles de oficina, extrucuturas metalicas a los mejores precios del mercado  somos fabricantes directos</h2>
-    <h4>Servicios y productos que ofrecemos</h4>
-    <ul>
-     
-        <li>Puertas de seguridad</li>
-        <li>Sillas en diferentes modelos </li>
-        <li>Muebles de oficina </li>  
-        <li>Pintura al horno</li>
-    </ul>
-    <h3>Contacto </h3> <h2>Teléfono: 032618359</h2>
-     <h2>Desarrollado por Alex Duchi</h2>
     <footer>
-        <p>&copy; 2023 Metalmecanica PEREZ. Todos los derechos reservados.</p>
+        <p>Desarrollado por Alex Duchi | Asignatura: Desarrollo Web | &copy; 2026 Metalmecánica PEREZ</p>
     </footer>
 </body>
 </html>
