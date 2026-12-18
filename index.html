@@ -3,160 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MI PROYECTO WEB</title>
-    <style>
-        body {
-            font-family: 'Times New Roman', Times, serif, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #0a0a0a;
-            color: #e6d3d3;
-            padding: 20px;
-            text-align: center;
-        }
-        h1 {
-            margin: 0;
-            color: hsla(0, 33%, 99%, 0.975);
-        }
-        nav {
-            background-color: #444;
-            color: #fff;
-            padding: 10px;
-            text-align: center;
-        }
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            margin: 0 14px;
-            font-weight: bold;
-        }
-        nav a:hover { color: hsl(74, 100%, 50%); }
-         main {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-        }     
-        section, aside {
-            background: #f3e3e3;
-            border-left: 5px solid #d4e157;
-            padding: 16px 20px;
-            margin-bottom: 20px;
-        }
-
-        img { max-width: 100%; height: auto; }
-        iframe { max-width: 100%;}
-          footer {
-            background: #0a0a0a;
-            color: #fff;
-            text-align: center;
-            padding: 14px;
-        }
-        #catalogo div {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-       #catalogo img {
-        display: block;
-        margin: 0 auto;
-        width: 250px;
-        height: 200px;
-        object-fit: cover;
-        border-radius: 8px;
-    }
-    iframe {
-        display: block;
-        margin: 20px auto;
-        
-    }
-    #quienes-somos img {
-        display: block;
-        margin: 20px auto 0;
-    }
-
-    </style>  
-
+    <meta name="description" content="Fabricación de muebles de oficina, estructuras metálicas y puertas de seguridad en Riobamba.">
+    <title>Metalmecánica PEREZ | Muebles y estructuras metálicas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Metalmecanica PEREZ</h1>
+    <header class="encabezado text-center p-3">
+        <h1 class="titulo-principal h2 m-0">Metalmecánica PEREZ</h1>
+        <p class="mb-0">Muebles de oficina y soluciones metálicas a medida</p>
     </header>
-    <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#quienes-somos">Quiénes Somos</a>
-        <a href="#servicios">Servicios y Productos</a>
-        <a href="#contacto">Contacto</a>
-        <a href="#catalogo">Catálogo </a>
-        <a href="#video-trabajos">Video trabajos</a>
+
+    <nav class="menu navbar navbar-expand-lg navbar-dark" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">METALMECANICA PEREZ</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video-trabajos">Trabajos</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
+
     <main>
-        <section id="inicio">
-            <h2>Bienvenidos a Metalmecanica PEREZ</h2>
-            <p>Somos una empresa dedicada a la fabricación y venta de muebles de oficina y estructuras metálicas de alta calidad.</p>
-        </section>
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-            <p>Metalmecánica PEREZ es un emprendimiento familiar ubicado en San Vicente de Yaruquies de la ciudad de Riobamba, dedicado a la fabricación y venta de todo tipo de muebles de oficina, estructuras metálicas, puertas de seguridad y sillas en diferentes modelos. Trabajamos con materiales resistentes y acabados de calidad, aplicando pintura al horno para que cada producto tenga mayor durabilidad y una mejor presentación. Nuestro objetivo es ofrecer a hogares, negocios e instituciones de la región soluciones metálicas seguras, funcionales y a medida, con precios justos y entrega puntual. Cada trabajo se realiza con atención al detalle, desde la toma de medidas hasta la instalación final, porque creemos que la confianza de nuestros clientes se gana cumpliendo lo prometido. Con experiencia en el oficio y compromiso con el servicio.</p>
-            <img src="img/mecanica_perez.png" alt="Taller de Metalmecánica PEREZ" width="500">
-        
-        </section>
-        <article>
-
-             <section id="servicios">
-              <h2>Servicios y Productos</h2>
-             <ul>
-                <li>Puertas de seguridad</li>
-                <li>Sillas en diferentes modelos</li>
-                <li>Muebles de oficina</li>
-                <li>Estructuras metálicas </li>
-                <li>Pintura al horno</li>
-               </ul>
-        </section>
-        </article>
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>Teléfono: <a href="tel:032618359">032618359</a></p>
-            <p>Email: <a href="mailto:netitoperez@gmail.com">netitoperez@gmail.com</a></p>
-            <p>Dirección: San Vicente de Yaruquies, Riobamba, Ecuador</p>
-            <p>
-                Síguenos en nuestras redes sociales:
-                <a href="https://www.facebook.com/profile.php?id=100063692602067&locale=es_LA" target="_blank">Facebook</a>
-                <a href="https://wa.me/593986099064" target="_blank">WhatsApp</a>
-            </p>
-        </section>
-
-        <section>
-            <h2>Ubicación</h2>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d997.025969734604!2d-78.6842250968749!3d-1.6797240723690436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1ssan%20vicente%20de%20yaruquies%20riobamba!5e0!3m2!1ses!2sec!4v1796705908759!5m2!1ses!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                       <p>Estamos ubicados en San Vicente de Yaruquies, Riobamba, Ecuador.</p>
-        </section>
-        <section id="catalogo">
-            <h2>Catálogo   </h2>
-            <div>
-                <img src="img/mesa1.jpg" alt="Mesa de oficina" width="300">
-                <img src="img/mesa2.jpg" alt="Silla de oficina" width="300">
-                <img src="img/mesa5.jpg" alt="Estructura metálica" width="300">
+        <section id="inicio" class="inicio p-4 p-md-5 mb-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <p class="text-uppercase fw-bold mb-2">Calidad y confianza en cada proyecto</p>
+                        <h2 class="display-5">Bienvenidos a Metalmecánica PEREZ</h2>
+                        <p class="texto-inicio lead">Fabricamos y vendemos muebles de oficina y estructuras metálicas de alta calidad, con acabados duraderos y soluciones a medida.</p>
+                        <a class="btn btn-accent btn-lg mt-2" href="#contacto">Solicitar información</a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="btn btn-outline-light btn-lg" href="#catalogo">Ver catálogo</a>
+                    </div>
+                </div>
             </div>
         </section>
-        <section id="video-trabajos">
-            <h2>Video trabajos </h2>
-            <iframe width="560" height="315" 
-            <iframe src="https://www.facebook.com/plugins/video.php?height=420&href=https%3A%2F%2Fwww.facebook.com%2F100063692602067%2Fvideos%2F371202290234702%2F&show_text=false&width=560&t=0" width="560" height="420" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true">
-            
-            </iframe>
-        </section>
-        <aside>
-            <h2>Información importante</h2>
-            
-            <p>Horario de atención: lunes a viernes de 08:00 a 17:00 y sábados de 08:00 a 13:00.</p>
-            <p>Promoción: Pregunta por descuentos en la compra de varios muebles de oficina.</p>
-        </aside>
+
+        <div class="container">
+            <section id="quienes-somos" class="content-panel">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h2 class="section-heading">Quiénes Somos</h2>
+                        <p>Metalmecánica PEREZ es un emprendimiento familiar ubicado en San Vicente de Yaruquies de la ciudad de Riobamba, dedicado a la fabricación y venta de todo tipo de muebles de oficina, estructuras metálicas, puertas de seguridad y sillas en diferentes modelos.</p>
+                        <p>Trabajamos con materiales resistentes y acabados de calidad, aplicando pintura al horno para que cada producto tenga mayor durabilidad y una mejor presentación. Nuestro objetivo es ofrecer a hogares, negocios e instituciones de la región soluciones metálicas seguras, funcionales y a medida, con precios justos y entrega puntual.</p>
+                        <p class="mb-0">Cada trabajo se realiza con atención al detalle, desde la toma de medidas hasta la instalación final, porque creemos que la confianza de nuestros clientes se gana cumpliendo lo prometido.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <img class="img-fluid imagen-taller" src="img/mecanica_perez.png" alt="Taller de Metalmecánica PEREZ">
+                    </div>
+                </div>
+            </section>
+
+            <article id="servicios">
+                <section>
+                    <h2 class="section-heading text-center">Servicios y Productos</h2>
+                    <div class="row g-3">
+                        <div class="col-sm-6 col-lg">
+                            <div class="card tarjeta"><div class="card-body"><h3 class="h5 card-title">Puertas de seguridad</h3><p class="card-text mb-0">Fabricación resistente y a medida para proteger tus espacios.</p></div></div>
+                        </div>
+                        <div class="col-sm-6 col-lg">
+                            <div class="card tarjeta"><div class="card-body"><h3 class="h5 card-title">Sillas</h3><p class="card-text mb-0">Modelos funcionales para distintos espacios y necesidades.</p></div></div>
+                        </div>
+                        <div class="col-sm-6 col-lg">
+                            <div class="card tarjeta"><div class="card-body"><h3 class="h5 card-title">Muebles de oficina</h3><p class="card-text mb-0">Mobiliario práctico y durable para tu lugar de trabajo.</p></div></div>
+                        </div>
+                        <div class="col-sm-6 col-lg">
+                            <div class="card tarjeta"><div class="card-body"><h3 class="h5 card-title">Estructuras metálicas</h3><p class="card-text mb-0">Diseño y fabricación de estructuras según tu proyecto.</p></div></div>
+                        </div>
+                        <div class="col-sm-6 col-lg">
+                            <div class="card tarjeta"><div class="card-body"><h3 class="h5 card-title">Pintura al horno</h3><p class="card-text mb-0">Acabados de calidad que mejoran la presentación y durabilidad.</p></div></div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <section id="catalogo">
+                <h2 class="section-heading text-center">Catálogo</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card tarjeta">
+                            <button class="enlace-imagen-producto" type="button" data-bs-toggle="modal" data-bs-target="#modalImagenProducto" data-bs-image="img/mesa1.jpg" aria-label="Ampliar imagen de la mesa de oficina">
+                                <img class="card-img-top img-fluid" src="img/mesa1.jpg" alt="Mesa de oficina">
+                            </button>
+                            <div class="card-body"><h3 class="h5 card-title">Muebles de oficina</h3><a class="btn btn-accent" href="#contacto">Consultar</a></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card tarjeta">
+                            <button class="enlace-imagen-producto" type="button" data-bs-toggle="modal" data-bs-target="#modalImagenProducto" data-bs-image="img/mesa2.jpg" aria-label="Ampliar imagen de la silla de oficina">
+                                <img class="card-img-top img-fluid" src="img/mesa2.jpg" alt="Silla de oficina">
+                            </button>
+                            <div class="card-body"><h3 class="h5 card-title">Sillas de oficina</h3><a class="btn btn-accent" href="#contacto">Consultar</a></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card tarjeta">
+                            <button class="enlace-imagen-producto" type="button" data-bs-toggle="modal" data-bs-target="#modalImagenProducto" data-bs-image="img/mesa5.jpg" aria-label="Ampliar imagen de la estructura metálica">
+                                <img class="card-img-top img-fluid" src="img/mesa5.jpg" alt="Estructura metálica">
+                            </button>
+                            <div class="card-body"><h3 class="h5 card-title">Estructuras metálicas</h3><a class="btn btn-accent" href="#contacto">Consultar</a></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="modal fade" id="modalImagenProducto" tabindex="-1" aria-labelledby="modalImagenProductoLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content modal-producto">
+                        <div class="modal-header border-0 pb-0">
+                            <h2 class="modal-title visually-hidden" id="modalImagenProductoLabel">Imagen ampliada del producto</h2>
+                            <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal" aria-label="Cerrar imagen ampliada"></button>
+                        </div>
+                        <div class="modal-body pt-0 text-center">
+                            <img class="img-fluid" id="imagenProductoAmpliada" src="" alt="">
+                            <p class="text-white mt-2 mb-0" id="nombreImagenProducto"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section id="contacto" class="contact-panel">
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <h2 class="section-heading">Contacto</h2>
+                        <p>Teléfono: <a href="tel:032618359">032618359</a></p>
+                        <p>Correo: <a href="mailto:netitoperez@gmail.com">netitoperez@gmail.com</a></p>
+                        <p>Dirección: San Vicente de Yaruquies, Riobamba, Ecuador</p>
+                        <div class="contact-links">
+                            <a class="btn btn-outline-primary" href="mailto:netitoperez@gmail.com">Enviar correo</a>
+                            <a class="btn btn-success" href="https://wa.me/593986099064" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                            <a class="btn btn-outline-primary" href="https://www.facebook.com/profile.php?id=100063692602067&amp;locale=es_LA" target="_blank" rel="noopener noreferrer">Facebook</a>
+                            <a class="btn btn-outline-secondary" href="#ubicacion">Ver ubicación</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <h3 class="h4 mb-3">Envíanos un mensaje</h3>
+                        <form class="formulario">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="nombre">Nombre</label>
+                                    <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="correo">Correo electrónico</label>
+                                    <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="asunto">Asunto</label>
+                                    <input class="form-control" type="text" id="asunto" name="asunto" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="mensaje">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                                </div>
+                                <div class="col-12"><button class="btn btn-accent" type="submit">Enviar mensaje</button></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ubicacion">
+                <h2 class="section-heading">Ubicación</h2>
+                <div class="content-panel">
+                    <p>Estamos ubicados en San Vicente de Yaruquies, Riobamba, Ecuador.</p>
+                    <div class="embed-responsive">
+                        <iframe class="map-frame" title="Mapa de ubicación de Metalmecánica PEREZ" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d997.025969734604!2d-78.6842250968749!3d-1.6797240723690436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1ssan%20vicente%20de%20yaruquies%20riobamba!5e0!3m2!1ses!2sec!4v1796705908759!5m2!1ses!2sec" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <section id="video-trabajos">
+                <h2 class="section-heading">Video de trabajos</h2>
+                <div class="embed-responsive">
+                    <iframe class="video-frame" title="Video de trabajos de Metalmecánica PEREZ" src="https://www.facebook.com/plugins/video.php?height=420&amp;href=https%3A%2F%2Fwww.facebook.com%2F100063692602067%2Fvideos%2F371202290234702%2F&amp;show_text=false&amp;width=560&amp;t=0" loading="lazy" scrolling="no" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <aside class="aviso p-3 m-3">
+                <h2 class="h4 section-heading">Información importante</h2>
+                <p>Horario de atención: lunes a viernes de 08:00 a 17:00 y sábados de 08:00 a 13:00.</p>
+                <p class="mb-0">Promoción: pregunta por descuentos en la compra de varios muebles de oficina.</p>
+            </aside>
+        </div>
     </main>
-    <footer>
-        <p>Desarrollado por Alex Duchi | Asignatura: Desarrollo Web | &copy; 2026 Metalmecánica PEREZ</p>
+
+    <footer class="pie text-center p-3">
+        <p class="mb-0">Desarrollado por Alex Duchi | Asignatura: Desarrollo Web | &copy; 2026 Metalmecánica PEREZ</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        const modalImagenProducto = document.getElementById("modalImagenProducto");
+        modalImagenProducto.addEventListener("show.bs.modal", (event) => {
+            const botonImagen = event.relatedTarget;
+            const imagen = botonImagen.querySelector("img");
+            const imagenAmpliada = document.getElementById("imagenProductoAmpliada");
+
+            imagenAmpliada.src = botonImagen.dataset.bsImage;
+            imagenAmpliada.alt = imagen.alt;
+            document.getElementById("nombreImagenProducto").textContent = imagen.alt;
+        });
+    </script>
 </body>
 </html>
